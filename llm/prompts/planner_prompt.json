@@ -1,0 +1,30 @@
+{
+  "description": "Planner must output a JSON object with a task_summary, ordered steps, and an output_schema.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "task_summary": {"type": "string"},
+      "steps": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {"type": "integer"},
+            "action": {"type": "string"},
+            "tool": {"type": ["string", "null"]},
+            "params": {"type": ["object", "null"]}
+          },
+          "required": ["id", "action"]
+        }
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "result_summary": {"type": "string"},
+          "details": {"type": "array"}
+        }
+      }
+    },
+    "required": ["task_summary", "steps", "output_schema"]
+  }
+}

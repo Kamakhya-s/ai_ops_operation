@@ -1,0 +1,414 @@
+{
+  "execution": [
+    {
+      "result": {
+        "items": [
+          {
+            "description": "Learn how to design, develop, deploy and iterate on production-grade ML applications.",
+            "name": "GokuMohandas/Made-With-ML",
+            "stars": 46161,
+            "url": "https://github.com/GokuMohandas/Made-With-ML"
+          },
+          {
+            "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+            "name": "apache/airflow",
+            "stars": 44146,
+            "url": "https://github.com/apache/airflow"
+          }
+        ],
+        "raw": {
+          "incomplete_results": false,
+          "items": [
+            {
+              "allow_forking": true,
+              "archive_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/{archive_format}{/ref}",
+              "archived": false,
+              "assignees_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/assignees{/user}",
+              "blobs_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/git/blobs{/sha}",
+              "branches_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/branches{/branch}",
+              "clone_url": "https://github.com/GokuMohandas/Made-With-ML.git",
+              "collaborators_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/collaborators{/collaborator}",
+              "comments_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/comments{/number}",
+              "commits_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/commits{/sha}",
+              "compare_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/compare/{base}...{head}",
+              "contents_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/contents/{+path}",
+              "contributors_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/contributors",
+              "created_at": "2018-11-05T03:44:27Z",
+              "default_branch": "main",
+              "deployments_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/deployments",
+              "description": "Learn how to design, develop, deploy and iterate on production-grade ML applications.",
+              "disabled": false,
+              "downloads_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/downloads",
+              "events_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/events",
+              "fork": false,
+              "forks": 7241,
+              "forks_count": 7241,
+              "forks_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/forks",
+              "full_name": "GokuMohandas/Made-With-ML",
+              "git_commits_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/git/commits{/sha}",
+              "git_refs_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/git/refs{/sha}",
+              "git_tags_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/git/tags{/sha}",
+              "git_url": "git://github.com/GokuMohandas/Made-With-ML.git",
+              "has_discussions": false,
+              "has_downloads": true,
+              "has_issues": true,
+              "has_pages": false,
+              "has_projects": true,
+              "has_wiki": true,
+              "homepage": "https://madewithml.com",
+              "hooks_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/hooks",
+              "html_url": "https://github.com/GokuMohandas/Made-With-ML",
+              "id": 156157055,
+              "is_template": false,
+              "issue_comment_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/issues/comments{/number}",
+              "issue_events_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/issues/events{/number}",
+              "issues_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/issues{/number}",
+              "keys_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/keys{/key_id}",
+              "labels_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/labels{/name}",
+              "language": "Jupyter Notebook",
+              "languages_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/languages",
+              "license": {
+                "key": "mit",
+                "name": "MIT License",
+                "node_id": "MDc6TGljZW5zZTEz",
+                "spdx_id": "MIT",
+                "url": "https://api.github.com/licenses/mit"
+              },
+              "merges_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/merges",
+              "milestones_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/milestones{/number}",
+              "mirror_url": null,
+              "name": "Made-With-ML",
+              "node_id": "MDEwOlJlcG9zaXRvcnkxNTYxNTcwNTU=",
+              "notifications_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/notifications{?since,all,participating}",
+              "open_issues": 24,
+              "open_issues_count": 24,
+              "owner": {
+                "avatar_url": "https://avatars.githubusercontent.com/u/8000987?v=4",
+                "events_url": "https://api.github.com/users/GokuMohandas/events{/privacy}",
+                "followers_url": "https://api.github.com/users/GokuMohandas/followers",
+                "following_url": "https://api.github.com/users/GokuMohandas/following{/other_user}",
+                "gists_url": "https://api.github.com/users/GokuMohandas/gists{/gist_id}",
+                "gravatar_id": "",
+                "html_url": "https://github.com/GokuMohandas",
+                "id": 8000987,
+                "login": "GokuMohandas",
+                "node_id": "MDQ6VXNlcjgwMDA5ODc=",
+                "organizations_url": "https://api.github.com/users/GokuMohandas/orgs",
+                "received_events_url": "https://api.github.com/users/GokuMohandas/received_events",
+                "repos_url": "https://api.github.com/users/GokuMohandas/repos",
+                "site_admin": false,
+                "starred_url": "https://api.github.com/users/GokuMohandas/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/GokuMohandas/subscriptions",
+                "type": "User",
+                "url": "https://api.github.com/users/GokuMohandas",
+                "user_view_type": "public"
+              },
+              "permissions": {
+                "admin": false,
+                "maintain": false,
+                "pull": true,
+                "push": false,
+                "triage": false
+              },
+              "private": false,
+              "pulls_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/pulls{/number}",
+              "pushed_at": "2024-08-18T04:34:15Z",
+              "releases_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/releases{/id}",
+              "score": 1.0,
+              "size": 4001,
+              "ssh_url": "git@github.com:GokuMohandas/Made-With-ML.git",
+              "stargazers_count": 46161,
+              "stargazers_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/stargazers",
+              "statuses_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/statuses/{sha}",
+              "subscribers_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/subscribers",
+              "subscription_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/subscription",
+              "svn_url": "https://github.com/GokuMohandas/Made-With-ML",
+              "tags_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/tags",
+              "teams_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/teams",
+              "topics": [
+                "data-engineering",
+                "data-quality",
+                "data-science",
+                "deep-learning",
+                "distributed-ml",
+                "distributed-training",
+                "llms",
+                "machine-learning",
+                "mlops",
+                "natural-language-processing",
+                "python",
+                "pytorch",
+                "ray"
+              ],
+              "trees_url": "https://api.github.com/repos/GokuMohandas/Made-With-ML/git/trees{/sha}",
+              "updated_at": "2026-02-05T14:22:27Z",
+              "url": "https://api.github.com/repos/GokuMohandas/Made-With-ML",
+              "visibility": "public",
+              "watchers": 46161,
+              "watchers_count": 46161,
+              "web_commit_signoff_required": false
+            },
+            {
+              "allow_forking": true,
+              "archive_url": "https://api.github.com/repos/apache/airflow/{archive_format}{/ref}",
+              "archived": false,
+              "assignees_url": "https://api.github.com/repos/apache/airflow/assignees{/user}",
+              "blobs_url": "https://api.github.com/repos/apache/airflow/git/blobs{/sha}",
+              "branches_url": "https://api.github.com/repos/apache/airflow/branches{/branch}",
+              "clone_url": "https://github.com/apache/airflow.git",
+              "collaborators_url": "https://api.github.com/repos/apache/airflow/collaborators{/collaborator}",
+              "comments_url": "https://api.github.com/repos/apache/airflow/comments{/number}",
+              "commits_url": "https://api.github.com/repos/apache/airflow/commits{/sha}",
+              "compare_url": "https://api.github.com/repos/apache/airflow/compare/{base}...{head}",
+              "contents_url": "https://api.github.com/repos/apache/airflow/contents/{+path}",
+              "contributors_url": "https://api.github.com/repos/apache/airflow/contributors",
+              "created_at": "2015-04-13T18:04:58Z",
+              "default_branch": "main",
+              "deployments_url": "https://api.github.com/repos/apache/airflow/deployments",
+              "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+              "disabled": false,
+              "downloads_url": "https://api.github.com/repos/apache/airflow/downloads",
+              "events_url": "https://api.github.com/repos/apache/airflow/events",
+              "fork": false,
+              "forks": 16420,
+              "forks_count": 16420,
+              "forks_url": "https://api.github.com/repos/apache/airflow/forks",
+              "full_name": "apache/airflow",
+              "git_commits_url": "https://api.github.com/repos/apache/airflow/git/commits{/sha}",
+              "git_refs_url": "https://api.github.com/repos/apache/airflow/git/refs{/sha}",
+              "git_tags_url": "https://api.github.com/repos/apache/airflow/git/tags{/sha}",
+              "git_url": "git://github.com/apache/airflow.git",
+              "has_discussions": true,
+              "has_downloads": true,
+              "has_issues": true,
+              "has_pages": false,
+              "has_projects": true,
+              "has_wiki": false,
+              "homepage": "https://airflow.apache.org/",
+              "hooks_url": "https://api.github.com/repos/apache/airflow/hooks",
+              "html_url": "https://github.com/apache/airflow",
+              "id": 33884891,
+              "is_template": false,
+              "issue_comment_url": "https://api.github.com/repos/apache/airflow/issues/comments{/number}",
+              "issue_events_url": "https://api.github.com/repos/apache/airflow/issues/events{/number}",
+              "issues_url": "https://api.github.com/repos/apache/airflow/issues{/number}",
+              "keys_url": "https://api.github.com/repos/apache/airflow/keys{/key_id}",
+              "labels_url": "https://api.github.com/repos/apache/airflow/labels{/name}",
+              "language": "Python",
+              "languages_url": "https://api.github.com/repos/apache/airflow/languages",
+              "license": {
+                "key": "apache-2.0",
+                "name": "Apache License 2.0",
+                "node_id": "MDc6TGljZW5zZTI=",
+                "spdx_id": "Apache-2.0",
+                "url": "https://api.github.com/licenses/apache-2.0"
+              },
+              "merges_url": "https://api.github.com/repos/apache/airflow/merges",
+              "milestones_url": "https://api.github.com/repos/apache/airflow/milestones{/number}",
+              "mirror_url": null,
+              "name": "airflow",
+              "node_id": "MDEwOlJlcG9zaXRvcnkzMzg4NDg5MQ==",
+              "notifications_url": "https://api.github.com/repos/apache/airflow/notifications{?since,all,participating}",
+              "open_issues": 1733,
+              "open_issues_count": 1733,
+              "owner": {
+                "avatar_url": "https://avatars.githubusercontent.com/u/47359?v=4",
+                "events_url": "https://api.github.com/users/apache/events{/privacy}",
+                "followers_url": "https://api.github.com/users/apache/followers",
+                "following_url": "https://api.github.com/users/apache/following{/other_user}",
+                "gists_url": "https://api.github.com/users/apache/gists{/gist_id}",
+                "gravatar_id": "",
+                "html_url": "https://github.com/apache",
+                "id": 47359,
+                "login": "apache",
+                "node_id": "MDEyOk9yZ2FuaXphdGlvbjQ3MzU5",
+                "organizations_url": "https://api.github.com/users/apache/orgs",
+                "received_events_url": "https://api.github.com/users/apache/received_events",
+                "repos_url": "https://api.github.com/users/apache/repos",
+                "site_admin": false,
+                "starred_url": "https://api.github.com/users/apache/starred{/owner}{/repo}",
+                "subscriptions_url": "https://api.github.com/users/apache/subscriptions",
+                "type": "Organization",
+                "url": "https://api.github.com/users/apache",
+                "user_view_type": "public"
+              },
+              "permissions": {
+                "admin": false,
+                "maintain": false,
+                "pull": true,
+                "push": false,
+                "triage": false
+              },
+              "private": false,
+              "pulls_url": "https://api.github.com/repos/apache/airflow/pulls{/number}",
+              "pushed_at": "2026-02-05T14:53:52Z",
+              "releases_url": "https://api.github.com/repos/apache/airflow/releases{/id}",
+              "score": 1.0,
+              "size": 528568,
+              "ssh_url": "git@github.com:apache/airflow.git",
+              "stargazers_count": 44146,
+              "stargazers_url": "https://api.github.com/repos/apache/airflow/stargazers",
+              "statuses_url": "https://api.github.com/repos/apache/airflow/statuses/{sha}",
+              "subscribers_url": "https://api.github.com/repos/apache/airflow/subscribers",
+              "subscription_url": "https://api.github.com/repos/apache/airflow/subscription",
+              "svn_url": "https://github.com/apache/airflow",
+              "tags_url": "https://api.github.com/repos/apache/airflow/tags",
+              "teams_url": "https://api.github.com/repos/apache/airflow/teams",
+              "topics": [
+                "airflow",
+                "apache",
+                "apache-airflow",
+                "automation",
+                "dag",
+                "data-engineering",
+                "data-integration",
+                "data-orchestrator",
+                "data-pipelines",
+                "data-science",
+                "elt",
+                "etl",
+                "machine-learning",
+                "mlops",
+                "orchestration",
+                "python",
+                "scheduler",
+                "workflow",
+                "workflow-engine",
+                "workflow-orchestration"
+              ],
+              "trees_url": "https://api.github.com/repos/apache/airflow/git/trees{/sha}",
+              "updated_at": "2026-02-05T14:30:16Z",
+              "url": "https://api.github.com/repos/apache/airflow",
+              "visibility": "public",
+              "watchers": 44146,
+              "watchers_count": 44146,
+              "web_commit_signoff_required": false
+            }
+          ],
+          "total_count": 76616
+        }
+      },
+      "status": "success",
+      "step_id": 1,
+      "tool": "github_search_repositories"
+    },
+    {
+      "result": {
+        "condition": "haze",
+        "humidity": 68,
+        "location": "Indore",
+        "raw": {
+          "base": "stations",
+          "clouds": {
+            "all": 20
+          },
+          "cod": 200,
+          "coord": {
+            "lat": 22.7179,
+            "lon": 75.8333
+          },
+          "dt": 1770304046,
+          "id": 1269743,
+          "main": {
+            "feels_like": 19.94,
+            "grnd_level": 955,
+            "humidity": 68,
+            "pressure": 1019,
+            "sea_level": 1019,
+            "temp": 20.1,
+            "temp_max": 20.1,
+            "temp_min": 20.1
+          },
+          "name": "Indore",
+          "sys": {
+            "country": "IN",
+            "id": 9067,
+            "sunrise": 1770255268,
+            "sunset": 1770295609,
+            "type": 1
+          },
+          "timezone": 19800,
+          "visibility": 3000,
+          "weather": [
+            {
+              "description": "haze",
+              "icon": "50n",
+              "id": 721,
+              "main": "Haze"
+            }
+          ],
+          "wind": {
+            "deg": 70,
+            "speed": 2.57
+          }
+        },
+        "temperature": 20.1
+      },
+      "status": "success",
+      "step_id": 2,
+      "tool": "get_current_weather"
+    }
+  ],
+  "final": {
+    "details": [
+      {
+        "repositories": [
+          {
+            "description": "Learn how to design, develop, deploy and iterate on production-grade ML applications.",
+            "name": "GokuMohandas/Made-With-ML",
+            "stars": 46161,
+            "url": "https://github.com/GokuMohandas/Made-With-ML"
+          },
+          {
+            "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+            "name": "apache/airflow",
+            "stars": 44146,
+            "url": "https://github.com/apache/airflow"
+          }
+        ],
+        "weather_info": {
+          "condition": "haze",
+          "humidity": 68,
+          "location": "Indore",
+          "temperature": 20.1
+        }
+      }
+    ],
+    "result_summary": "Found 2 repositories and fetched weather for Indore"
+  },
+  "plan": {
+    "output_schema": {
+      "properties": {
+        "details": {
+          "type": "array"
+        },
+        "result_summary": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "steps": [
+      {
+        "action": "Search GitHub for 'mlops' sorted by stars",
+        "id": 1,
+        "params": {
+          "order": "desc",
+          "per_page": 2,
+          "query": "mlops",
+          "sort": "stars"
+        },
+        "tool": "github_search_repositories"
+      },
+      {
+        "action": "Get current weather for Indore",
+        "id": 2,
+        "params": {
+          "location": "Indore"
+        },
+        "tool": "get_current_weather"
+      }
+    ],
+    "task_summary": "Fallback plan for: Find top 2 GitHub repos for mlops and get current weather in Indore"
+  }
+}

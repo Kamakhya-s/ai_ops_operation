@@ -1,0 +1,24 @@
+{
+  "description": "Verifier must return a JSON object that conforms to the plan.output_schema. If any data is missing or partial, mark fields with 'partial' and include an explanation field.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "result_summary": {"type": "string"},
+      "details": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "step_id": {"type": "integer"},
+            "status": {"type": "string"},
+            "data": {"type": ["object", "null"]},
+            "notes": {"type": "string"}
+          },
+          "required": ["step_id", "status"]
+        }
+      },
+      "explanation": {"type": "string"}
+    },
+    "required": ["result_summary", "details"]
+  }
+}
